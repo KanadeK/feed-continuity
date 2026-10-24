@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Synthetic migration demo</title>
+    <link>https://example.test/</link>
+    <description>Intentional identity drift: expected to fail.</description>
+    <item>
+      <title>Demonstration episode</title>
+      <guid isPermaLink="false">unexpected-new-guid</guid>
+      <enclosure url="https://old.example/one.mp3" length="1000" type="audio/mpeg"/>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+    </item>
+  </channel>
+</rss>
