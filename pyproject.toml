@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Offline podcast RSS migration checks for retained episode identities and numbering"
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 license-files = ["LICENSE"]
 authors = [{name = "KanadeK"}]
 dependencies = []
